@@ -1,0 +1,40 @@
+body{
+    background-color: antiquewhite;
+}
+.details{
+    text-align: center;
+    border: 5px solid black;
+    width: 450px;
+    margin:auto;
+}
+#head{
+    background-color: green;
+    color:whitesmoke;
+    border: 2px solid black;
+}
+#cta{
+    background-color: orange;
+    border: 2px solid black;
+}
+#cr{
+    background-color: grey;
+    /* color:whitesmoke; */
+    border: 2px solid black;
+}
+#ca{
+    background-color: teal;
+    border: 2px solid black;
+}
+#ir{
+    background-color: cornflowerblue;
+    border: 2px solid black;
+}
+#result{
+    background-color:green;
+    border: 2px solid black;
+}
+@media(min-width:320px){
+    .details{
+        font-size: 1.5em;
+    }
+}
